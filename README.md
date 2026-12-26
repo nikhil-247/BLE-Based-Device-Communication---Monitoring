@@ -121,6 +121,12 @@ Use this project only with devices you own or are authorized to inspect. BLE adv
 
 BLE discovery behavior varies by operating system and adapter. Some platforms expose different advertisement fields and require additional permissions. GATT operations also depend on the target device's available services and characteristic properties.
 
+## Contributing
+
+Contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) for setup, mock-mode testing, and pull request guidance. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md), use the issue templates for bugs and feature ideas, and read [SECURITY.md](SECURITY.md) before reporting a security or privacy concern.
+
+The mock scanner and automated tests are designed to make development possible without physical BLE hardware. Hardware-specific checks should be clearly identified in issue and pull request reports.
+
 ## License
 
-MIT
+MIT License. See [LICENSE](LICENSE) for the full text.
